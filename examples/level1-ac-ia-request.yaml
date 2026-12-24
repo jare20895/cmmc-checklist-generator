@@ -1,0 +1,11 @@
+organization: Example Defense LLC
+system_name: Edge Collaboration Portal
+profile: level-1
+domains:
+  - AC
+  - IA
+default_status: ready-for-review
+default_owner: Compliance Lead
+owner_by_domain:
+  AC: IT Manager
+  IA: IAM Administrator
